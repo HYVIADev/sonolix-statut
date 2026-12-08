@@ -1,6 +1,6 @@
 {
  "produit": "Sonolix",
- "genere_le": "2026-12-08T18:50:16+01:00",
+ "genere_le": "2026-12-08T19:00:17+01:00",
  "etat_global": "degrade",
  "resume": "Envoi du compte rendu vers Doctolib : quelques dépôts en échec.",
  "pastille": "Envoi Doctolib perturbé",
@@ -88,7 +88,7 @@
    "cle": "envoi_doctolib",
    "nom": "Envoi du compte rendu vers Doctolib",
    "etat": "degrade",
-   "detail": "1 échec(s) sur 11 envois",
+   "detail": "1 échec(s) sur 10 envois",
    "aide": "Le dépôt automatique dans le dossier Doctolib du patient.",
    "libelles": {
     "degrade": "Quelques dépôts en échec"
@@ -965,12 +965,6 @@
   "acces_ris": {
    "heures": [
     {
-     "h": "2026-12-07T19",
-     "etat": "operationnel",
-     "pert": 0,
-     "mes": 60
-    },
-    {
      "h": "2026-12-07T20",
      "etat": "operationnel",
      "pert": 0,
@@ -1106,7 +1100,13 @@
      "h": "2026-12-08T18",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 51
+     "mes": 60
+    },
+    {
+     "h": "2026-12-08T19",
+     "etat": "operationnel",
+     "pert": 0,
+     "mes": 1
     }
    ],
    "jours": {
@@ -1418,23 +1418,17 @@
     "2026-12-08": {
      "etat": "degrade",
      "pert": 15,
-     "mes": 1128
+     "mes": 1138
     }
    },
    "dispo": {
     "pct": 99.86,
     "depuis": "2026-11-08",
-    "mes": 43154
+    "mes": 43104
    }
   },
   "liste_travail": {
    "heures": [
-    {
-     "h": "2026-12-07T19",
-     "etat": "operationnel",
-     "pert": 0,
-     "mes": 60
-    },
     {
      "h": "2026-12-07T20",
      "etat": "operationnel",
@@ -1571,7 +1565,13 @@
      "h": "2026-12-08T18",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 51
+     "mes": 60
+    },
+    {
+     "h": "2026-12-08T19",
+     "etat": "operationnel",
+     "pert": 0,
+     "mes": 1
     }
    ],
    "jours": {
@@ -1883,24 +1883,18 @@
     "2026-12-08": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1128
+     "mes": 1138
     }
    },
    "dispo": {
     "pct": 97.2,
     "depuis": "2026-11-08",
-    "mes": 43154
+    "mes": 43104
    }
   },
   "images": {
    "heures": [
     {
-     "h": "2026-12-07T19",
-     "etat": "operationnel",
-     "pert": 0,
-     "mes": 60
-    },
-    {
      "h": "2026-12-07T20",
      "etat": "operationnel",
      "pert": 0,
@@ -2036,7 +2030,13 @@
      "h": "2026-12-08T18",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 51
+     "mes": 60
+    },
+    {
+     "h": "2026-12-08T19",
+     "etat": "operationnel",
+     "pert": 0,
+     "mes": 1
     }
    ],
    "jours": {
@@ -2348,24 +2348,18 @@
     "2026-12-08": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1128
+     "mes": 1138
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-08",
-    "mes": 43154
+    "mes": 43104
    }
   },
   "dictee": {
    "heures": [
     {
-     "h": "2026-12-07T19",
-     "etat": "operationnel",
-     "pert": 0,
-     "mes": 60
-    },
-    {
      "h": "2026-12-07T20",
      "etat": "operationnel",
      "pert": 0,
@@ -2501,7 +2495,13 @@
      "h": "2026-12-08T18",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 51
+     "mes": 60
+    },
+    {
+     "h": "2026-12-08T19",
+     "etat": "operationnel",
+     "pert": 0,
+     "mes": 1
     }
    ],
    "jours": {
@@ -2813,24 +2813,18 @@
     "2026-12-08": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1128
+     "mes": 1138
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-08",
-    "mes": 43154
+    "mes": 43104
    }
   },
   "redaction_ia": {
    "heures": [
     {
-     "h": "2026-12-07T19",
-     "etat": "operationnel",
-     "pert": 0,
-     "mes": 60
-    },
-    {
      "h": "2026-12-07T20",
      "etat": "operationnel",
      "pert": 0,
@@ -2966,7 +2960,13 @@
      "h": "2026-12-08T18",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 51
+     "mes": 60
+    },
+    {
+     "h": "2026-12-08T19",
+     "etat": "operationnel",
+     "pert": 0,
+     "mes": 1
     }
    ],
    "jours": {
@@ -3278,23 +3278,17 @@
     "2026-12-08": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1128
+     "mes": 1138
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-08",
-    "mes": 43154
+    "mes": 43104
    }
   },
   "apercu_images": {
    "heures": [
-    {
-     "h": "2026-12-07T19",
-     "etat": "operationnel",
-     "pert": 0,
-     "mes": 60
-    },
     {
      "h": "2026-12-07T20",
      "etat": "operationnel",
@@ -3431,7 +3425,13 @@
      "h": "2026-12-08T18",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 51
+     "mes": 60
+    },
+    {
+     "h": "2026-12-08T19",
+     "etat": "operationnel",
+     "pert": 0,
+     "mes": 1
     }
    ],
    "jours": {
@@ -3743,23 +3743,17 @@
     "2026-12-08": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1128
+     "mes": 1138
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-08",
-    "mes": 43154
+    "mes": 43104
    }
   },
   "signature": {
    "heures": [
-    {
-     "h": "2026-12-07T19",
-     "etat": "operationnel",
-     "pert": 0,
-     "mes": 60
-    },
     {
      "h": "2026-12-07T20",
      "etat": "operationnel",
@@ -3896,7 +3890,13 @@
      "h": "2026-12-08T18",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 51
+     "mes": 60
+    },
+    {
+     "h": "2026-12-08T19",
+     "etat": "operationnel",
+     "pert": 0,
+     "mes": 1
     }
    ],
    "jours": {
@@ -4208,23 +4208,17 @@
     "2026-12-08": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1128
+     "mes": 1138
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-08",
-    "mes": 43154
+    "mes": 43104
    }
   },
   "envoi_doctolib": {
    "heures": [
-    {
-     "h": "2026-12-07T19",
-     "etat": "operationnel",
-     "pert": 0,
-     "mes": 60
-    },
     {
      "h": "2026-12-07T20",
      "etat": "operationnel",
@@ -4360,8 +4354,14 @@
     {
      "h": "2026-12-08T18",
      "etat": "degrade",
-     "pert": 51,
-     "mes": 51
+     "pert": 60,
+     "mes": 60
+    },
+    {
+     "h": "2026-12-08T19",
+     "etat": "degrade",
+     "pert": 1,
+     "mes": 1
     }
    ],
    "jours": {
@@ -4672,24 +4672,18 @@
     },
     "2026-12-08": {
      "etat": "degrade",
-     "pert": 148,
-     "mes": 1128
+     "pert": 158,
+     "mes": 1138
     }
    },
    "dispo": {
-    "pct": 96.8,
+    "pct": 96.78,
     "depuis": "2026-11-08",
-    "mes": 43154
+    "mes": 43104
    }
   },
   "portail_confrere": {
    "heures": [
-    {
-     "h": "2026-12-07T19",
-     "etat": "operationnel",
-     "pert": 0,
-     "mes": 60
-    },
     {
      "h": "2026-12-07T20",
      "etat": "operationnel",
@@ -4826,7 +4820,13 @@
      "h": "2026-12-08T18",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 51
+     "mes": 60
+    },
+    {
+     "h": "2026-12-08T19",
+     "etat": "operationnel",
+     "pert": 0,
+     "mes": 1
     }
    ],
    "jours": {
@@ -5138,13 +5138,13 @@
     "2026-12-08": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1128
+     "mes": 1138
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-08",
-    "mes": 43154
+    "mes": 43104
    }
   }
  },
