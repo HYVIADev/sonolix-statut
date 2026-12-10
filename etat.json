@@ -1,8 +1,8 @@
 {
  "produit": "Sonolix",
- "genere_le": "2026-12-10T17:17:04+01:00",
- "etat_global": "panne_partielle",
- "resume": "Envoi du compte rendu vers Doctolib : panne partielle.",
+ "genere_le": "2026-12-10T17:32:07+01:00",
+ "etat_global": "degrade",
+ "resume": "Envoi du compte rendu vers Doctolib : quelques dépôts en échec.",
  "pastille": "Envoi Doctolib perturbé",
  "libelles": {
   "operationnel": "Opérationnel",
@@ -87,8 +87,8 @@
   {
    "cle": "envoi_doctolib",
    "nom": "Envoi du compte rendu vers Doctolib",
-   "etat": "panne_partielle",
-   "detail": "2 échec(s) sur 4 envois",
+   "etat": "degrade",
+   "detail": "1 échec(s) sur 4 envois",
    "aide": "Le dépôt automatique dans le dossier Doctolib du patient.",
    "libelles": {
     "degrade": "Quelques dépôts en échec"
@@ -98,7 +98,7 @@
     "panne_partielle": "Envoi Doctolib perturbé",
     "panne_majeure": "Envoi Doctolib interrompu"
    },
-   "depuis": "2026-12-10T17:13:05+01:00"
+   "depuis": "2026-12-10T17:28:05+01:00"
   },
   {
    "cle": "portail_confrere",
@@ -1106,7 +1106,7 @@
      "h": "2026-12-10T17",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 18
+     "mes": 33
     }
    ],
    "jours": {
@@ -1428,13 +1428,13 @@
     "2026-12-10": {
      "etat": "operationnel",
      "pert": 2,
-     "mes": 1035
+     "mes": 1050
     }
    },
    "dispo": {
     "pct": 99.86,
     "depuis": "2026-11-10",
-    "mes": 43124
+    "mes": 43139
    }
   },
   "liste_travail": {
@@ -1581,7 +1581,7 @@
      "h": "2026-12-10T17",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 18
+     "mes": 33
     }
    ],
    "jours": {
@@ -1903,13 +1903,13 @@
     "2026-12-10": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1035
+     "mes": 1050
     }
    },
    "dispo": {
     "pct": 97.2,
     "depuis": "2026-11-10",
-    "mes": 43124
+    "mes": 43139
    }
   },
   "images": {
@@ -2056,7 +2056,7 @@
      "h": "2026-12-10T17",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 18
+     "mes": 33
     }
    ],
    "jours": {
@@ -2378,13 +2378,13 @@
     "2026-12-10": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1035
+     "mes": 1050
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-10",
-    "mes": 43124
+    "mes": 43139
    }
   },
   "dictee": {
@@ -2531,7 +2531,7 @@
      "h": "2026-12-10T17",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 18
+     "mes": 33
     }
    ],
    "jours": {
@@ -2853,13 +2853,13 @@
     "2026-12-10": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1035
+     "mes": 1050
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-10",
-    "mes": 43124
+    "mes": 43139
    }
   },
   "redaction_ia": {
@@ -3006,7 +3006,7 @@
      "h": "2026-12-10T17",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 18
+     "mes": 33
     }
    ],
    "jours": {
@@ -3328,13 +3328,13 @@
     "2026-12-10": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1035
+     "mes": 1050
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-10",
-    "mes": 43124
+    "mes": 43139
    }
   },
   "apercu_images": {
@@ -3481,7 +3481,7 @@
      "h": "2026-12-10T17",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 18
+     "mes": 33
     }
    ],
    "jours": {
@@ -3803,13 +3803,13 @@
     "2026-12-10": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1035
+     "mes": 1050
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-10",
-    "mes": 43124
+    "mes": 43139
    }
   },
   "signature": {
@@ -3956,7 +3956,7 @@
      "h": "2026-12-10T17",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 18
+     "mes": 33
     }
    ],
    "jours": {
@@ -4278,13 +4278,13 @@
     "2026-12-10": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1035
+     "mes": 1050
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-10",
-    "mes": 43124
+    "mes": 43139
    }
   },
   "envoi_doctolib": {
@@ -4430,8 +4430,8 @@
     {
      "h": "2026-12-10T17",
      "etat": "panne_partielle",
-     "pert": 18,
-     "mes": 18
+     "pert": 33,
+     "mes": 33
     }
    ],
    "jours": {
@@ -4751,15 +4751,15 @@
      "mes": 1437
     },
     "2026-12-10": {
-     "etat": "degrade",
-     "pert": 75,
-     "mes": 1035
+     "etat": "panne_partielle",
+     "pert": 90,
+     "mes": 1050
     }
    },
    "dispo": {
-    "pct": 96.56,
+    "pct": 96.53,
     "depuis": "2026-11-10",
-    "mes": 43124
+    "mes": 43139
    }
   },
   "portail_confrere": {
@@ -4906,7 +4906,7 @@
      "h": "2026-12-10T17",
      "etat": "operationnel",
      "pert": 0,
-     "mes": 18
+     "mes": 33
     }
    ],
    "jours": {
@@ -5228,13 +5228,13 @@
     "2026-12-10": {
      "etat": "operationnel",
      "pert": 0,
-     "mes": 1035
+     "mes": 1050
     }
    },
    "dispo": {
     "pct": 100.0,
     "depuis": "2026-11-10",
-    "mes": 43124
+    "mes": 43139
    }
   }
  },
